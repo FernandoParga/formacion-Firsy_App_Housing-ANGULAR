@@ -1,0 +1,26 @@
+import {Injectable} from '@angular/core';
+import {HousingLocationInfo} from './housinglocation.interface';
+@Injectable({
+  providedIn: 'root',
+})
+export class HousingService {
+  url = 'http://localhost:3000/locations';
+  async getAllHousingLocations(): Promise<HousingLocationInfo[]> {
+    try {
+      const data = await fetch(this.url);
+      return (await data.json()) ?? [];
+    } catch (error) {
+      console.error('Error fetching housing locations:', error);
+      return [];
+    }
+  }
+  async getHousingLocationById(id: number): Promise<HousingLocationInfo | undefined> {
+    const data = await fetch(this.url);
+    const housingLocationList: HousingLocationInfo[] = (await data.json()) ?? [];
+    return housingLocationList.find((housingLocation) => housingLocation.id === id);
+  }
+  submitApplication(firstName: string, lastName: string, email: string) {
+    // tslint:disable-next-line
+    console.log(firstName, lastName, email);
+  }
+}

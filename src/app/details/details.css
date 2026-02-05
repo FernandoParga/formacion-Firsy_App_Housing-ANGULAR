@@ -1,0 +1,115 @@
+/* Estilos para la página de detalles del listado */
+.listing-photo {
+  height: 600px; /* Altura de la foto */
+  width: 50%; /* Ancho de la foto */
+  object-fit: cover; /* Ajuste de la imagen */
+  border-radius: 30px; /* Bordes redondeados */
+  float: right; /* Flotación a la derecha */
+}
+
+/* Encabezado del listado */
+.listing-heading {
+  color:  black; /* Color primario */
+  font-size: 48pt; /* Tamaño de fuente */
+  font-weight: bold; /* Negrita */
+  font-style: italic; /* Cursiva */
+  text-decoration: underline;   /*subrayado*/
+  margin-bottom: 15px; /* Margen inferior */
+  margin-left: 10px; /* Margen izquierdo */
+}
+
+/* Ubicación del listado */
+.listing-location::before {
+  content: url("/public/location-pin.svg") / ""; /* Icono de ubicación */
+}
+
+/* Estilos adicionales */
+.listing-location {
+  font-size: 24pt;
+  margin-bottom: 15px;
+  margin-left: 10px;
+}
+
+/* Descripción del listado */
+.listing-features > .section-heading {
+  color: var(--secondary-color); /* Color secundario */
+  font-size: 24pt; /* Tamaño de fuente */
+  margin-bottom: 15px; /* Margen inferior */
+  margin-left: 10px; /* Margen superior */
+}
+
+/* Lista de características */
+.listing-features {
+  margin-bottom: 20px;
+}
+
+/* Características individuales */
+.listing-features li {
+  font-size: 14pt;
+}
+li {
+  list-style-type: disc;
+  margin-left: 50px
+}
+
+/* Sección de aplicación */
+.listing-apply .section-heading {
+  font-size: 18pt;
+  text-decoration: underline;
+  margin-bottom: 15px;
+  margin-left: 10px;
+}
+label,
+/* Estilos para las etiquetas y campos de entrada */
+input {
+  display: block;
+  margin-left: 10px;
+}
+/* Estilos para las etiquetas */
+label {
+  color: var(--secondary-color);
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 12pt;
+}
+/* Estilos para los campos de entrada */
+input {
+  font-size: 16pt;
+  margin-bottom: 15px;
+  padding: 10px;
+  width: 400px;
+  border-top: none;
+  border-right: none;
+  border-left: 20px ;
+  border-bottom: solid 0.3px;
+  margin-left: 20px;
+}
+
+/* Estilos responsivos */
+@media (max-width: 1024px) {
+  .listing-photo {
+    width: 100%;
+    height: 400px;
+  }
+}
+@media (max-width: 600px) {
+  .listing-photo {
+    height: 300px;
+  }
+}
+button {
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 16pt;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-left: 20px;
+}
+button:hover {
+  background-color: var(--secondary-color);
+}
+
